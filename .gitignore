@@ -1,0 +1,10 @@
+# build outputs
+*.o
+hello
+hello32
+return
+
+# not handwritten (examples/notes written by Claude); kept locally only
+hello.asm
+hello32.asm
+README.md
